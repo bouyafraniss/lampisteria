@@ -2,6 +2,8 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 const WebSocket = require('ws');
+const stripeLib = require('stripe');
+const stripe = process.env.STRIPE_SECRET_KEY ? stripeLib(process.env.STRIPE_SECRET_KEY) : null;
 
 const PORT = Number(process.env.PORT) || 3000;
 const WS_PORT = Number(process.env.WS_PORT) || Number(process.env.PORT) || 3000;
@@ -15,6 +17,42 @@ function stopServer() {
 
 process.on('SIGINT', stopServer);
 process.on('SIGTERM', stopServer);
+
+// Endpoint de pago con Stripe (opcional, requiere STRIPE_SECRET_KEY)
+function handleStripeCheckout(req, res) {
+    let body = '';
+    req.on('data', c => body += c);
+    req.on('end', async () => {
+        if (!stripe) {
+            res.writeHead(503, { 'Content-Type': 'application/json; charset=utf-8' });
+            res.end(JSON.stringify({ error: 'Pago con tarjeta no configurado. Define STRIPE_SECRET_KEY.' }));
+            return;
+        }
+        try {
+            const data = JSON.parse(body || '{}');
+            const items = (data.items || []).map(it => ({
+                price_data: {
+                    currency: 'eur',
+                    product_data: { name: it.name },
+                    unit_amount: Math.round((it.price || 0) * 100)
+                },
+                quantity: it.quantity || 1
+            }));
+            const session = await stripe.checkout.sessions.create({
+                payment_method_types: ['card'],
+                line_items: items,
+                mode: 'payment',
+                success_url: (data.successUrl || 'http://localhost:3000') + '?pago=ok',
+                cancel_url: (data.cancelUrl || 'http://localhost:3000') + '?pago=cancelado'
+            });
+            res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8' });
+            res.end(JSON.stringify({ url: session.url }));
+        } catch (e) {
+            res.writeHead(500, { 'Content-Type': 'application/json; charset=utf-8' });
+            res.end(JSON.stringify({ error: e.message }));
+        }
+    });
+}
 
 // Servidor HTTP para archivos estÃ¡ticos
 const MIME = {
@@ -42,6 +80,8 @@ const server = http.createServer((req, res) => {
         res.end('Solicitud no vÃ¡lida');
         return;
     }
+
+    if (req.method === 'POST' && pathname === '/api/checkout') { handleStripeCheckout(req, res); return; }
 
     if (pathname === '/') pathname = '/index.html';
 

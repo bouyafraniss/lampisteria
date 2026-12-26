@@ -172,12 +172,22 @@ function vCart(){const L=lines(),t=total(),b=t/(1+CAT.iva/100),env=FM.e=='Envío
  return `<div class="crumb"><a onclick="go('inicio')">Inicio</a> › Cesta</div><h1 style="margin-bottom:12px">Tu cesta</h1><div class="cart"><div>${L.map(x=>`<div class="li"><div class="vis" style="--h:${hue(x.p.cat)};cursor:default">${IC[x.p.cat]||'🧰'}</div><div><b>${E(x.p.n)}</b><div class="note" style="margin:2px 0 6px">Ref. ${E(x.p.cod)} · ${eur(x.p.p)} c/u</div><div style="max-width:140px">${qty(x.p)}</div></div><div style="text-align:right"><b>${eur(x.p.p*x.q)}</b><br><button class="note" style="background:none;border:0;cursor:pointer;color:var(--er)" onclick="del(${x.p.i})">Quitar</button></div></div>`).join('')}</div>
  <div><div class="bx sm2"><h3>Resumen</h3><div><span>Base imponible</span><span>${eur(b)}</span></div><div><span>IVA ${CAT.iva} %</span><span>${eur(t-b)}</span></div><div><span>Entrega</span><span>${env?'Envío a confirmar':'Recogida gratis'}</span></div><div class="tt"><span>Total</span><span>${eur(t)}</span></div></div>
  <div class="bx"><h3>Tus datos</h3><label class="f">Nombre<input value="${E(FM.n)}" autocomplete="name" oninput="FM.n=this.value;saveF()"></label><label class="f">Teléfono<input value="${E(FM.t)}" inputmode="tel" autocomplete="tel" oninput="FM.t=this.value;saveF()"></label><label class="f">Entrega<select onchange="FM.e=this.value;saveF();render(false)"><option ${!env?'selected':''}>Recoger en tienda</option><option ${env?'selected':''}>Envío a domicilio</option></select></label>${env?`<label class="f">Dirección de entrega<input value="${E(FM.d)}" autocomplete="street-address" oninput="FM.d=this.value;saveF()"></label>`:''}<label class="f">Notas (opcional)<textarea rows="2" oninput="FM.o=this.value;saveF()">${E(FM.o)}</textarea></label>
- <button class="go wa" onclick="send('w')">Enviar pedido por WhatsApp</button><button class="go ml" onclick="send('g')">Enviar pedido por correo</button><button class="go sc" onclick="copyP()">Copiar el pedido</button><button class="go sc" onclick="exportToManagement()">Enviar a gestión</button><p class="note">No se cobra nada en la web. Al recibir tu pedido te confirmamos disponibilidad, plazo y forma de pago.</p></div></div></div>`}
+ <button class="go wa" onclick="send('w')">Enviar pedido por WhatsApp</button><button class="go ml" onclick="send('g')">Enviar pedido por correo</button><button class="go sc" onclick="copyP()">Copiar el pedido</button><button class="go sc" onclick="exportToManagement()">Enviar a gestión</button><button class="go" style="background:#635bff" onclick="payCard()">💳 Pagar con tarjeta</button><p class="note">No se cobra nada en la web. Al recibir tu pedido te confirmamos disponibilidad, plazo y forma de pago.</p></div></div></div>`}
 function order(){const n=FM.n.trim(),t=FM.t.trim(),e=FM.e,d=FM.d.trim(),o=FM.o.trim();
  if(!lines().length){toast('Tu cesta está vacía');return null}if(!n||!t){toast('Escribe tu nombre y tu teléfono');return null}if(e=='Envío a domicilio'&&!d){toast('Escribe la dirección de entrega');return null}
  return 'Pedido tienda online\nCliente: '+n+'\nTeléfono: '+t+'\nEntrega: '+e+(e=='Envío a domicilio'?'\nDirección: '+d:'')+'\nProductos:\n'+lines().map(x=>x.p.cod+' × '+x.q+' · '+x.p.n+' · '+eur(x.p.p*x.q)).join('\n')+'\nTotal: '+eur(total())+' (IVA incluido)'+(o?'\nNotas: '+o:'')}
 function send(k){const m=order();if(!m)return;window.open(k=='w'?'https://wa.me/'+ph(CAT.telefono)+'?text='+encodeURIComponent(m):'https://mail.google.com/mail/?view=cm&to='+encodeURIComponent(CAT.email||'')+'&su='+encodeURIComponent('Pedido tienda online')+'&body='+encodeURIComponent(m),'_blank')}
 async function copyP(){const m=order();if(!m)return;try{await navigator.clipboard.writeText(m);toast('Pedido copiado')}catch(e){toast('No se pudo copiar')}}
+async function payCard(){
+  const L=lines(),t=total();if(!L.length){toast('Tu cesta está vacía');return}
+  const n=FM.n.trim(),tel=FM.t.trim();if(!n||!tel){toast('Escribe tu nombre y tu teléfono');return}
+  toast('Redirigiendo al pago...');
+  try{
+    const r=await fetch('/api/checkout',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({items:L.map(x=>({name:x.p.n,price:x.p.p,quantity:x.q})),successUrl:location.origin,cancelUrl:location.origin})});
+    const j=await r.json();
+    if(j.url)location.href=j.url;else toast(j.error||'No se pudo iniciar el pago');
+  }catch(e){toast('Error de conexión')}
+}
 function exportToManagement(){const m=order();if(!m)return;toast('Pedido listo para copiar y pegar en el chat de la app de gestión')}
 // Conexión WebSocket con la app de gestión
 let ws = null;
