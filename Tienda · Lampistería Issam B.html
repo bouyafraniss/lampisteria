@@ -7,7 +7,7 @@
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1519;--cd:#16222a;--tx:#e6eef2;--mu:#8ea0aa;--ac:#3fb4c8;--ac2:#f0955f;--bd:#26363f;--ok:#4cc17f;--er:#ef7b6e;--hd:#0a1115;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#0d1519;--cd:#16222a;--tx:#e6eef2;--mu:#8ea0aa;--ac:#3fb4c8;--ac2:#f0955f;--bd:#26363f;--ok:#4cc17f;--er:#ef7b6e;--hd:#0a1115;color-scheme:dark}
 *{box-sizing:border-box}html,body{margin:0}html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{background:var(--bg);color:var(--tx);font:15px/1.45 "Avenir Next","Segoe UI",system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums}
+body{padding-top:40px;background:var(--bg);color:var(--tx);font:15px/1.45 "Avenir Next","Segoe UI",system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hd);z-index:60}
 a{color:var(--ac)}button{font:inherit}
 .ut{background:var(--hd);color:#b9cbd4;font-size:12px;padding:7px 16px;display:flex;gap:16px;justify-content:space-between;align-items:center;flex-wrap:wrap}
@@ -76,6 +76,13 @@ footer h4{color:#fff;margin:0 0 8px;font-size:14px}footer p{margin:4px 0}footer 
 <main class="wrap" id="app"></main>
 <footer id="ft"></footer>
 <div id="ts"></div>
+<div id="radio" style="position:fixed;top:0;left:50%;transform:translateX(-50%);z-index:100;background:rgba(18,33,42,.95);color:#fff;border-radius:0 0 12px 12px;padding:6px 12px;display:flex;gap:8px;align-items:center;font-size:12px;backdrop-filter:blur(6px);box-shadow:0 2px 10px rgba(0,0,0,.3)">
+  <audio id="ra" preload="none" autoplay></audio>
+  <button id="rplay" onclick="rToggle()" style="background:#1fa855;border:0;color:#fff;border-radius:8px;padding:4px 8px;cursor:pointer">⏸</button>
+  <select id="rchan" onchange="rChange()" style="background:#12212a;color:#fff;border:1px solid #26363f;border-radius:6px;padding:2px 4px;font-size:11px;max-width:90px"></select>
+  <button onclick="rVol(-.1)" style="background:#2d4a57;border:0;color:#fff;border-radius:8px;padding:4px 6px;cursor:pointer">🔉</button>
+  <button onclick="rVol(.1)" style="background:#2d4a57;border:0;color:#fff;border-radius:8px;padding:4px 6px;cursor:pointer">🔊</button>
+</div>
 <script>
 /* CATÁLOGO: se sustituye con el archivo que se descarga desde la app de gestión */
 const CAT={negocio:"Lampistería Issam B.",telefono:"",email:"",iva:21,fecha:"2026-12-22",productos:[
@@ -248,6 +255,12 @@ function exportToManagement() {
 
 // Inicializar conexión cuando el DOM esté listo
 document.addEventListener('DOMContentLoaded', connectToManagement);
+// Radio
+const RCH=[{n:'Los 40',u:'https://25693.live.streamtheworld.com/LOS40.mp3'},{n:'Cadena SER',u:'https://25633.live.streamtheworld.com/CADENASER.mp3'},{n:'Europa FM',u:'https://streaming.europafm.com/europafm.mp3'},{n:'Cope',u:'https://flucast-b02-03.flumotion.com/cope/madrid.mp3'}];
+(function(){const s=document.getElementById('rchan');s.innerHTML=RCH.map((c,i)=>`<option value="${i}">${c.n}</option>`).join('');const a=document.getElementById('ra');a.src=RCH[0].u;a.volume=.15;a.play().catch(()=>{});})();
+function rToggle(){const a=document.getElementById('ra'),b=document.getElementById('rplay');if(a.paused){a.play();b.textContent='⏸'}else{a.pause();b.textContent='▶'}}
+function rChange(){const a=document.getElementById('ra'),i=+document.getElementById('rchan').value;a.src=RCH[i].u;a.play().catch(()=>{});document.getElementById('rplay').textContent='⏸'}
+function rVol(d){const a=document.getElementById('ra');a.volume=Math.max(0,Math.min(1,a.volume+d))}
 function inst(){window.open('https://wa.me/'+ph(CAT.telefono)+'?text='+encodeURIComponent('Hola, quiero pedir presupuesto de instalación. Necesito: '),'_blank')}
 function nv(){const h=H();$('#nav').innerHTML=`<button class="${h=='catalogo'&&!F.cat&&!F.of&&!F.oferta?'on':''}" onclick="catI(-1)">☰ Todo el catálogo</button>`+OFI.map((o,i)=>`<button class="${h=='catalogo'&&F.of==o&&!F.cat?'on':''}" onclick="ofi(${i})">${o}</button>`).join('')+`<button class="of ${h=='catalogo'&&F.oferta?'on':''}" onclick="ofer()">% Ofertas</button><button onclick="inst()">🛠️ Instalación</button>`}
 function hdr(){$('#cn').textContent=count();$('#ct').textContent=eur(total())}
