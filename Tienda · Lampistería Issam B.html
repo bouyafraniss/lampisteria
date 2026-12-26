@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Tienda · Lampistería Issam B.</title>
+<meta name="claude:search" content="Tienda online de ferretería y fontanería al estilo de las grandes cadenas de bricolaje: departamentos, ofertas, filtros por marca y precio, fichas de producto, cesta con IVA incluido y pedido por WhatsApp o correo. Recogida en tienda, envío a domicilio y servicio de instalación por lampistas.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f1f4f5;--cd:#fff;--tx:#14232b;--mu:#62737c;--ac:#0e7c8f;--ac2:#d9702f;--bd:#e0e6ea;--ok:#157a47;--er:#c0392b;--hd:#12212a;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1519;--cd:#16222a;--tx:#e6eef2;--mu:#8ea0aa;--ac:#3fb4c8;--ac2:#f0955f;--bd:#26363f;--ok:#4cc17f;--er:#ef7b6e;--hd:#0a1115;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1519;--cd:#16222a;--tx:#e6eef2;--mu:#8ea0aa;--ac:#3fb4c8;--ac2:#f0955f;--bd:#26363f;--ok:#4cc17f;--er:#ef7b6e;--hd:#0a1115;color-scheme:dark}
+*{box-sizing:border-box}html,body{margin:0}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--tx);font:15px/1.45 "Avenir Next","Segoe UI",system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hd);z-index:60}
+a{color:var(--ac)}button{font:inherit}
+.ut{background:var(--hd);color:#b9cbd4;font-size:12px;padding:7px 16px;display:flex;gap:16px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.ut span{display:flex;gap:14px;flex-wrap:wrap}.ut a{color:#d5e4ea;text-decoration:none}.ut a:hover{text-decoration:underline}
+.mh{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--cd);border-bottom:1px solid var(--bd);padding:10px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.lg{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--tx);cursor:pointer;background:none;border:0;padding:0}
+.mk{width:42px;height:42px;border-radius:12px;background:var(--ac);display:grid;place-items:center;font-size:22px}.lg b{display:block;font-size:17px;line-height:1.1}.lg small{display:block;color:var(--mu);font-size:11px}
+.sr{flex:1;min-width:200px;display:flex}.sr input{flex:1;border:2px solid var(--ac);border-right:0;border-radius:12px 0 0 12px;padding:11px 14px;background:var(--bg);color:var(--tx);font:inherit;min-width:0}
+.sr button{background:var(--ac);color:#fff;border:0;border-radius:0 12px 12px 0;padding:0 16px;cursor:pointer;font-size:16px}
+.cbn{background:var(--ac2);color:#fff;border:0;border-radius:12px;padding:10px 14px;font-weight:700;cursor:pointer;display:flex;gap:8px;align-items:center}.cbn b{background:#fff;color:#14232b;border-radius:11px;min-width:22px;height:22px;display:inline-grid;place-items:center;font-size:12px;padding:0 6px}
+.cn{background:var(--cd);border-bottom:1px solid var(--bd);display:flex;gap:2px;overflow-x:auto;padding:0 12px;scrollbar-width:none}.cn::-webkit-scrollbar{display:none}
+.cn button{background:none;border:0;border-bottom:3px solid transparent;color:var(--tx);padding:11px 12px;white-space:nowrap;cursor:pointer;font-size:14px}.cn button:hover,.cn button.on{border-color:var(--ac);color:var(--ac)}.cn button.of{color:var(--ac2);font-weight:700}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.crumb{font-size:13px;color:var(--mu);margin-bottom:10px}.crumb a{color:var(--mu);cursor:pointer;text-decoration:none}.crumb a:hover{color:var(--ac)}
+h1,h2,h3{margin:0}.sec{display:flex;justify-content:space-between;align-items:baseline;margin:26px 0 12px}.sec h2{font-size:20px}.sec a{font-size:14px;cursor:pointer}
+.hero{display:grid;gap:12px;grid-template-columns:1fr}@media(min-width:820px){.hero{grid-template-columns:2fr 1fr}}
+.bn{border-radius:18px;padding:24px;color:#fff;display:flex;flex-direction:column;justify-content:center;gap:8px;min-height:190px;background:linear-gradient(135deg,var(--ac),#0a5663)}
+.bn h2{font-size:26px;line-height:1.15}.bn p{margin:0;opacity:.92}.bn.b2{background:linear-gradient(135deg,#d9702f,#a94e18)}.bn.b3{background:linear-gradient(135deg,#2d4a57,#12212a)}.bn .tag{align-self:flex-start;background:rgba(255,255,255,.2);border-radius:20px;padding:3px 11px;font-size:12px}
+.bs{display:grid;gap:12px}.bs .bn{min-height:89px;padding:14px 18px}.bs .bn h2{font-size:17px}
+.btn{background:var(--ac2);color:#fff;border:0;border-radius:11px;padding:10px 16px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block;align-self:flex-start}.btn.g{background:var(--cd);color:var(--tx);border:1px solid var(--bd)}.btn.w{background:#1fa855}.btn:disabled{background:var(--bd);color:var(--mu);cursor:default}
+.vt{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px}@media(min-width:820px){.vt{grid-template-columns:repeat(4,1fr)}}
+.vt div{background:var(--cd);border:1px solid var(--bd);border-radius:14px;padding:12px;font-size:13px}.vt b{display:block;font-size:14px;margin-bottom:2px}
+.cats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}@media(min-width:620px){.cats{grid-template-columns:repeat(3,1fr)}}@media(min-width:900px){.cats{grid-template-columns:repeat(5,1fr)}}
+.ct{background:var(--cd);border:1px solid var(--bd);border-radius:14px;padding:14px 10px;text-align:center;cursor:pointer;border-top:4px solid hsl(var(--h) 65% 50%)}.ct:hover{border-color:var(--ac)}.ct i{font-style:normal;font-size:32px;display:block}.ct b{display:block;font-size:14px;margin-top:4px}.ct small{color:var(--mu)}
+.hs{display:flex;gap:12px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x proximity}.hs .pc{min-width:178px;max-width:178px;scroll-snap-align:start}
+.mr{display:flex;gap:8px;flex-wrap:wrap}.mr button{background:var(--cd);border:1px solid var(--bd);border-radius:20px;padding:8px 16px;cursor:pointer;color:var(--tx)}.mr button:hover{border-color:var(--ac);color:var(--ac)}
+.lay{display:grid;gap:16px}@media(min-width:860px){.lay{grid-template-columns:240px 1fr}}
+.fl{background:var(--cd);border:1px solid var(--bd);border-radius:14px;padding:14px;align-self:start}.fl h4{margin:14px 0 6px;font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--mu)}.fl h4:first-child{margin-top:0}
+.fl label{display:flex;gap:8px;align-items:center;font-size:14px;margin:5px 0;cursor:pointer}.fl label input{width:auto}.fl .cl{background:none;border:0;color:var(--tx);cursor:pointer;display:flex;justify-content:space-between;width:100%;padding:5px 0;font-size:14px;text-align:left}.fl .cl.on{color:var(--ac);font-weight:700}.fl .cl small{color:var(--mu)}
+.pr2{display:flex;gap:6px}.pr2 input{min-width:0}
+input,select{background:var(--bg);color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:9px;font:inherit;width:100%}
+.tb{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap}.tb h1{font-size:22px}.tb select{width:auto}
+.fbt{display:block}@media(min-width:860px){.fbt{display:none}}
+.pg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}@media(min-width:700px){.pg{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(min-width:1000px){.pg{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pc{background:var(--cd);border:1px solid var(--bd);border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:5px;position:relative}.pc:hover{box-shadow:0 4px 14px rgba(20,40,50,.12)}
+.vis{height:96px;border-radius:10px;background:var(--bg);display:grid;place-items:center;font-size:42px;border-top:4px solid hsl(var(--h) 65% 50%);cursor:pointer}.vis.big{height:300px;font-size:110px}
+.bd{position:absolute;top:16px;left:16px;background:var(--er);color:#fff;font-weight:700;font-size:12px;border-radius:6px;padding:2px 7px}
+.br{font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:var(--mu)}.pc h3{font-size:14px;line-height:1.25;cursor:pointer;font-weight:600}.pc h3:hover{color:var(--ac)}
+.pp{font-size:20px;font-weight:800}.pp s{font-size:13px;font-weight:400;color:var(--mu);margin-left:6px}.pp small{display:block;font-size:11px;font-weight:400;color:var(--mu)}
+.st{font-size:12px}.st.ok{color:var(--ok)}.st.lw{color:var(--ac2)}.st.no{color:var(--er)}
+.qy{display:flex;align-items:center;justify-content:space-between;gap:6px}.qy button{width:34px;height:34px;border-radius:10px;border:1px solid var(--bd);background:var(--cd);color:var(--tx);font-size:18px;cursor:pointer}
+.pd{display:grid;gap:20px}@media(min-width:860px){.pd{grid-template-columns:1fr 1fr}}
+.bx{background:var(--cd);border:1px solid var(--bd);border-radius:14px;padding:14px;margin-bottom:12px}.bx h3{font-size:15px;margin-bottom:8px}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}.tbl td{padding:7px 0;border-bottom:1px solid var(--bd)}.tbl td:first-child{color:var(--mu);width:40%}
+.cart{display:grid;gap:16px}@media(min-width:860px){.cart{grid-template-columns:1fr 360px}}
+.li{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;background:var(--cd);border:1px solid var(--bd);border-radius:14px;padding:10px;margin-bottom:8px}.li .vis{height:56px;font-size:26px}
+.sm2 div{display:flex;justify-content:space-between;padding:3px 0}.sm2 .tt{font-size:21px;font-weight:800;border-top:1px solid var(--bd);margin-top:6px;padding-top:8px}
+label.f{display:block;font-size:13px;color:var(--mu);margin:10px 0 0}label.f input,label.f select,label.f textarea{margin-top:4px}textarea{width:100%;background:var(--bg);color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:9px;font:inherit}
+.go{width:100%;margin-top:10px;border:0;border-radius:12px;padding:13px;font-weight:700;cursor:pointer;color:#fff}.go.wa{background:#1fa855}.go.ml{background:var(--ac)}.go.sc{background:var(--cd);color:var(--tx);border:1px solid var(--bd);font-weight:600}
+.note{font-size:12px;color:var(--mu);margin-top:10px}.emp{text-align:center;color:var(--mu);padding:40px 0}
+.sv{background:linear-gradient(135deg,#12212a,#2d4a57);color:#fff;border-radius:18px;padding:22px;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:26px}.sv h2{font-size:20px;margin-bottom:4px}.sv p{margin:0;opacity:.85}
+footer{background:var(--hd);color:#9fb4be;margin-top:34px;padding:28px 16px calc(28px + env(safe-area-inset-bottom,0px));font-size:13px}.fg{max-width:1180px;margin:0 auto;display:grid;gap:20px;grid-template-columns:repeat(2,1fr)}@media(min-width:820px){.fg{grid-template-columns:repeat(4,1fr)}}
+footer h4{color:#fff;margin:0 0 8px;font-size:14px}footer p{margin:4px 0}footer a{color:#d5e4ea;cursor:pointer;text-decoration:none}.cp{max-width:1180px;margin:20px auto 0;border-top:1px solid #26363f;padding-top:12px}
+#ts{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom,0px));background:var(--hd);color:#fff;padding:10px 18px;border-radius:22px;font-size:13px;display:none;z-index:70}
+
+.cats.of4{grid-template-columns:repeat(2,1fr)}@media(min-width:700px){.cats.of4{grid-template-columns:repeat(4,1fr)}}
+
+.sr2{font-size:12px;color:var(--mu)}.sr2 b{color:#e8a317;letter-spacing:1px;font-size:13px;font-weight:400}.rv{border-top:1px solid var(--bd);padding:12px 0}.rb{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;margin-bottom:6px}.bar5{height:8px;background:var(--bd);border-radius:5px;overflow:hidden}.bar5 i{display:block;height:100%;background:#e8a317}.sp button{background:none;border:0;font-size:30px;color:var(--bd);cursor:pointer;padding:2px}.sp button.on{color:#e8a317}
+#flw{display:none}#flw.open{display:block}@media(min-width:860px){#flw{display:block}}
+</style></head><body>
+<div class="ut"><span><span id="u1">Recogida en tienda</span><span>Envío a domicilio</span><span>Te asesoramos por WhatsApp</span></span><span><a id="uh" href="#" onclick="document.getElementById('ft').scrollIntoView({behavior:'smooth'});return false">Ayuda y contacto</a><a href="Lampister%C3%ADa%20%C2%B7%20Gesti%C3%B3n.html" title="Entrar a la app de gestión con tu usuario">🔑 Acceso</a></span></div>
+<header class="mh"><button class="lg" onclick="go('inicio')"><span class="mk">🔧</span><span><b id="nm">Lampistería</b><small>Ferretería y fontanería</small></span></button>
+<form class="sr" onsubmit="return false"><input id="q" type="search" placeholder="¿Qué material buscas? Nombre, marca o referencia" aria-label="Buscar" onkeydown="if(event.key=='Enter')bq()" oninput="if(H()=='catalogo'){F.q=this.value;rl()}"><button type="button" onclick="bq()" aria-label="Buscar">🔎</button></form>
+<button class="cbn" onclick="go('cesta')" aria-label="Ver cesta">🛒 <span id="ct">0,00 €</span> <b id="cn">0</b></button></header>
+<nav class="cn" id="nav"></nav>
+<main class="wrap" id="app"></main>
+<footer id="ft"></footer>
+<div id="ts"></div>
+<script>
+/* CATÁLOGO: se sustituye con el archivo que se descarga desde la app de gestión */
+const CAT={negocio:"Lampistería Issam B.",telefono:"",email:"",iva:21,fecha:"2026-12-22",productos:[
+{cod:"TUB15",n:"Tubo de cobre 15 mm (m)",cat:"Tubería",marca:"Cobrex",desc:"Tubo de cobre para agua fría y caliente. Precio por metro.",p:5.45,stock:60,res:[{n:"Cliente de ejemplo",e:5,t:"Tubo de buena calidad, llegó bien cortado a medida.",f:"2026-12-12",v:true,ej:true},{n:"Cliente de ejemplo",e:5,t:"Perfecto para mi reforma, repetiré.",f:"2026-12-01",ej:true}]},
+{cod:"TUB22",n:"Tubo de cobre 22 mm (m)",cat:"Tubería",marca:"Cobrex",desc:"Tubo de cobre de 22 mm para líneas principales. Precio por metro.",p:9.8,stock:40},
+{cod:"PVC40",n:"Tubo PVC evacuación 40 mm (barra 1,5 m)",cat:"Tubería",marca:"Plastiflow",desc:"Tubo de PVC para desagües de lavabo, bidé y fregadero.",p:4.6,stock:25},
+{cod:"MULT16",n:"Tubo multicapa 16 mm (m)",cat:"Tubería",marca:"Termofix",desc:"Tubería multicapa para instalaciones de agua y calefacción.",p:2.35,stock:80},
+{cod:"CODO15",n:"Codo de latón 15 mm",cat:"Accesorios",marca:"Cobrex",desc:"Codo de 90° para tubería de cobre de 15 mm.",p:2.18,stock:8},
+{cod:"TEFL",n:"Cinta de teflón",cat:"Accesorios",marca:"Sellofix",desc:"Cinta para sellar roscas y evitar pérdidas.",p:1.09,stock:40},
+{cod:"RACOR12",n:"Racor recto latón 1/2\"",cat:"Accesorios",marca:"Cobrex",desc:"Racor recto de latón para conexión de tuberías.",p:3.2,stock:50},
+{cod:"FLEX30",n:"Flexible inox 30 cm",cat:"Accesorios",marca:"Aquaflex",desc:"Flexible trenzado de acero inoxidable para grifos y sanitarios.",p:5.08,stock:3},
+{cod:"GRIF01",n:"Grifo monomando cocina",cat:"Grifería",marca:"Aquaflow",desc:"Grifo monomando de cocina con caño giratorio.",p:45.98,pant:59.9,stock:6,res:[{n:"Cliente de ejemplo",e:5,t:"Muy buen grifo, fácil de instalar y sin goteos.",f:"2026-12-10",v:true,ej:true},{n:"Cliente de ejemplo",e:4,t:"Buena calidad por el precio. El caño gira con suavidad.",f:"2026-12-05",ej:true},{n:"Cliente de ejemplo",e:3,t:"Funciona bien, aunque el acabado se marca con facilidad.",f:"2026-11-28",ej:true}]},
+{cod:"GRIF02",n:"Grifo monomando lavabo",cat:"Grifería",marca:"Aquaflow",desc:"Grifo monomando de lavabo con aireador ahorrador.",p:32.5,stock:9},
+{cod:"DUCH01",n:"Grifo termostático de ducha",cat:"Grifería",marca:"Termofix",desc:"Grifo termostático con control de temperatura y tope de seguridad.",p:89.9,pant:109.9,stock:4},
+{cod:"DUCH02",n:"Set de ducha con barra",cat:"Grifería",marca:"Aquaflow",desc:"Set de ducha con barra regulable, flexo y rociador de tres funciones.",p:39.95,stock:7},
+{cod:"SIF01",n:"Sifón botella lavabo",cat:"Desagües",marca:"Plastiflow",desc:"Sifón de botella para lavabo, fácil de montar.",p:9.08,stock:15},
+{cod:"SIF02",n:"Sifón fregadero doble",cat:"Desagües",marca:"Plastiflow",desc:"Sifón para fregadero de dos senos con rebosadero.",p:12.4,stock:10},
+{cod:"VALV01",n:"Válvula de desagüe lavabo",cat:"Desagües",marca:"Plastiflow",desc:"Válvula click-clack para lavabo con tapón.",p:6.95,stock:20},
+{cod:"CALEN10",n:"Calentador eléctrico 80 L",cat:"Calefacción",marca:"Termofix",desc:"Termo eléctrico de 80 litros para baño o cocina.",p:228.69,pant:259,stock:2,res:[{n:"Cliente de ejemplo",e:4,t:"Calienta bien y el montaje fue sencillo.",f:"2026-12-08",v:true,ej:true},{n:"Cliente de ejemplo",e:3,t:"Funciona bien, aunque tarda en calentar.",f:"2026-11-30",ej:true}]},
+{cod:"CALEN05",n:"Termo eléctrico 50 L",cat:"Calefacción",marca:"Termofix",desc:"Termo eléctrico de 50 litros, ideal para pisos pequeños.",p:169,stock:3},
+{cod:"RAD01",n:"Radiador de aluminio 6 elementos",cat:"Calefacción",marca:"Calorex",desc:"Radiador de aluminio de alto rendimiento para agua caliente.",p:74.5,stock:8},
+{cod:"VASE8",n:"Vaso de expansión 8 L",cat:"Calefacción",marca:"Calorex",desc:"Vaso de expansión para circuitos cerrados de calefacción.",p:19.9,stock:12},
+{cod:"VALV12",n:"Válvula de corte 1/2\"",cat:"Válvulas",marca:"Cobrex",desc:"Llave de paso de media pulgada para cortar el agua.",p:8.35,stock:30},
+{cod:"VALV34",n:"Válvula de corte 3/4\"",cat:"Válvulas",marca:"Cobrex",desc:"Llave de paso de tres cuartos de pulgada.",p:11.9,stock:22},
+{cod:"LLAVE01",n:"Llave de paso con maneta",cat:"Válvulas",marca:"Cobrex",desc:"Llave de paso de bola con maneta de cierre rápido.",p:7.45,stock:18},
+{cod:"LGRIF",n:"Llave grifa 14\"",cat:"Herramientas",marca:"Ferrotec",desc:"Llave grifa de acero forjado para tuberías.",p:18.9,stock:10},
+{cod:"CORT01",n:"Cortatubos de cobre 3-28 mm",cat:"Herramientas",marca:"Ferrotec",desc:"Cortatubos para cortes limpios en tubería de cobre.",p:16.5,pant:21,stock:6},
+{cod:"KIT01",n:"Kit de herramientas de fontanero",cat:"Herramientas",marca:"Ferrotec",desc:"Maletín con las herramientas básicas de fontanería.",p:54.9,stock:4},
+{cod:"FILT01",n:"Filtro de agua para grifo",cat:"Tratamiento del agua",marca:"Aquapure",desc:"Filtro de carbón activo para grifo de cocina.",p:14.9,stock:14},
+{cod:"DESC01",n:"Descalcificador doméstico 8 L",cat:"Tratamiento del agua",marca:"Aquapure",desc:"Descalcificador compacto para vivienda.",p:189,stock:2},
+{cod:"WC01",n:"Mecanismo de cisterna universal",cat:"Baño",marca:"Plastiflow",desc:"Mecanismo de descarga universal para cisterna de WC.",p:12.95,stock:16},
+{cod:"FLOT01",n:"Flotador de cisterna",cat:"Baño",marca:"Plastiflow",desc:"Flotador de alimentación lateral para cisterna.",p:6.2,stock:3},
+{cod:"TAPA01",n:"Tapa de WC amortiguada",cat:"Baño",marca:"Bañotec",desc:"Tapa de WC con cierre amortiguado y bisagras de acero.",p:24.9,stock:7},
+{cod:"CABLE15",n:"Cable eléctrico 1,5 mm² (m)",cat:"Cables",of:"Electricidad",marca:"Voltix",desc:"Cable unipolar de 1,5 mm² para circuitos de iluminación. Precio por metro.",p:0.95,stock:200},
+{cod:"CABLE25",n:"Cable eléctrico 2,5 mm² (m)",cat:"Cables",of:"Electricidad",marca:"Voltix",desc:"Cable unipolar de 2,5 mm² para tomas de corriente. Precio por metro.",p:1.45,stock:150},
+{cod:"INT01",n:"Interruptor simple empotrable",cat:"Mecanismos",of:"Electricidad",marca:"Voltix",desc:"Interruptor simple de empotrar, color blanco.",p:3.9,stock:40},
+{cod:"ENCH01",n:"Base de enchufe con toma de tierra",cat:"Mecanismos",of:"Electricidad",marca:"Voltix",desc:"Base de enchufe de empotrar de 16 A con toma de tierra.",p:4.5,pant:5.6,stock:35},
+{cod:"MULT01",n:"Multímetro digital",cat:"Herramientas",of:"Electricidad",marca:"Ferrotec",desc:"Multímetro digital para medir tensión, corriente y continuidad.",p:24.9,stock:5},
+{cod:"REG01",n:"Regulador de gas butano",cat:"Gas",of:"Gas",marca:"Gasfix",desc:"Regulador de baja presión para bombona de butano.",p:14.5,stock:12},
+{cod:"MANG01",n:"Manguera de gas con abrazaderas",cat:"Gas",of:"Gas",marca:"Gasfix",desc:"Manguera de gas con dos abrazaderas de seguridad.",p:11.9,pant:14.9,stock:9},
+{cod:"DET01",n:"Detector de fugas de gas",cat:"Gas",of:"Gas",marca:"Gasfix",desc:"Detector doméstico de gas con alarma sonora.",p:39.9,stock:6}]};
+const $=s=>document.querySelector(s),E=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const OFI=['Fontanería','Electricidad','Calefacción','Gas'],OFM={'Tubería':'Fontanería','Accesorios':'Fontanería','Grifería':'Fontanería','Desagües':'Fontanería','Válvulas':'Fontanería','Tratamiento del agua':'Fontanería','Baño':'Fontanería','Herramientas':'Fontanería','Calefacción':'Calefacción','Cables':'Electricidad','Mecanismos':'Electricidad','Gas':'Gas'};
+const eur=n=>(+n||0).toLocaleString('es-ES',{style:'currency',currency:'EUR'}),P=CAT.productos.map((p,i)=>({...p,i,marca:p.marca||'',pant:p.pant||0,of:p.of||OFM[p.cat]||''}));
+const CATS=[...new Set(P.map(p=>p.cat))].sort((a,b)=>a.localeCompare(b,'es')),MARCAS=[...new Set(P.map(p=>p.marca).filter(Boolean))].sort();
+const IC={'Tubería':'🔧','Accesorios':'🔩','Grifería':'🚰','Desagües':'🪠','Calefacción':'♨️','Válvulas':'🚿','Herramientas':'🛠️','Tratamiento del agua':'💧','Baño':'🚽','Cables':'🔌','Mecanismos':'💡','Gas':'🔥'},hue=c=>(CATS.indexOf(c)*47+170)%360,off=p=>p.pant>p.p?Math.round((1-p.p/p.pant)*100):0;
+const F0=()=>({cat:'',of:'',rt:0,marca:[],min:'',max:'',stock:false,oferta:false,q:'',sort:'rel'});let F=F0(),cart={},FM={n:'',t:'',e:'Recoger en tienda',d:'',o:''};
+try{cart=JSON.parse(localStorage.getItem('tienda_cart')||'{}');FM=Object.assign(FM,JSON.parse(localStorage.getItem('tienda_form')||'{}'))}catch(e){}
+const saveC=()=>{try{localStorage.setItem('tienda_cart',JSON.stringify(cart))}catch(e){}},saveF=()=>{try{localStorage.setItem('tienda_form',JSON.stringify(FM))}catch(e){}};
+const toast=t=>{const e=$('#ts');e.textContent=t;e.style.display='block';setTimeout(()=>e.style.display='none',2400)};
+const H=()=>location.hash.slice(1)||'inicio',go=h=>{if(H()==h)render();else location.hash=h};
+const lines=()=>Object.keys(cart).map(c=>({p:P.find(x=>x.cod==c),q:cart[c]})).filter(x=>x.p),total=()=>lines().reduce((a,x)=>a+x.p.p*x.q,0),count=()=>lines().reduce((a,x)=>a+x.q,0);
+const ph=t=>{let p=(t||'').replace(/\D/g,'');return p.length==9?'34'+p:p};
+const stt=p=>p.stock<=0?['no','Sin stock']:p.stock<=3?['lw','Últimas unidades']:['ok','En stock'];
+const avg=p=>(p.res&&p.res.length)?p.res.reduce((a,r)=>a+r.e,0)/p.res.length:0,cnt=p=>(p.res||[]).length,stars=x=>'★'.repeat(Math.round(x))+'☆'.repeat(5-Math.round(x)),fx=x=>x.toFixed(1).replace('.',',');
+let RV={e:0,n:'',t:'',open:false};
+function vOpi(p){const L=p.res||[],n=L.length,a=avg(p),d=[5,4,3,2,1].map(s=>L.filter(r=>r.e==s).length);
+ return `<div class="bx" id="opi"><h3>Opiniones de clientes</h3>`+(n?`<div class="rb"><div style="text-align:center"><div style="font-size:34px;font-weight:800">${fx(a)}</div><div class="sr2"><b>${stars(a)}</b></div><div class="note" style="margin:0">${n} ${n==1?'opinión':'opiniones'}</div></div><div>${d.map((c,i)=>`<div style="display:flex;gap:8px;align-items:center;font-size:12px"><span style="width:24px">${5-i}★</span><div class="bar5" style="flex:1"><i style="width:${Math.round(c/n*100)}%"></i></div><span style="width:20px;text-align:right">${c}</span></div>`).join('')}</div></div>`:'<p class="note" style="margin:0 0 8px">Todavía no hay opiniones de este producto. ¡Sé el primero!</p>')+
+ L.map(r=>`<div class="rv"><div class="sr2"><b>${stars(r.e)}</b> <strong style="color:var(--tx)">${E(r.n)}</strong> · ${E(r.f)}${r.v?' · <span style="color:var(--ok)">Compra verificada</span>':''}${r.ej?' · <i>Opinión de ejemplo</i>':''}</div><div style="margin-top:4px">${E(r.t)}</div></div>`).join('')+
+ (RV.open?`<div class="rv"><b>Escribe tu opinión</b><div class="sp">${[1,2,3,4,5].map(s=>`<button class="${s<=RV.e?'on':''}" onclick="RV.e=${s};render(false)" aria-label="${s} estrellas">★</button>`).join('')}</div><label class="f">Tu nombre<input value="${E(RV.n)}" oninput="RV.n=this.value"></label><label class="f">Tu opinión<textarea rows="3" oninput="RV.t=this.value">${E(RV.t)}</textarea></label><button class="go wa" onclick="sendOp(${p.i},'w')">Enviar por WhatsApp</button><button class="go ml" onclick="sendOp(${p.i},'g')">Enviar por correo</button><p class="note">Publicamos solo opiniones reales de clientes, después de revisarlas.</p></div>`:`<button class="btn g" style="margin-top:10px" onclick="RV.open=true;render(false)">Escribir una opinión</button>`)+`</div>`}
+function sendOp(i,k){const p=P[i];if(!RV.e){toast('Elige las estrellas');return}if(!RV.n.trim()||RV.t.trim().length<10){toast('Escribe tu nombre y un comentario de al menos 10 letras');return}
+ const m='Opinión de producto\nProducto: '+p.cod+' · '+p.n+'\nValoración: '+RV.e+'/5\nNombre: '+RV.n.trim()+'\nComentario: '+RV.t.trim();
+ window.open(k=='w'?'https://wa.me/'+ph(CAT.telefono)+'?text='+encodeURIComponent(m):'https://mail.google.com/mail/?view=cm&to='+encodeURIComponent(CAT.email||'')+'&su='+encodeURIComponent('Opinión de producto')+'&body='+encodeURIComponent(m),'_blank');RV={e:0,n:'',t:'',open:false};toast('Gracias. Revisaremos tu opinión antes de publicarla');render(false)}
+const qty=p=>`<div class="qy"><button onclick="chg(${p.i},-1)" aria-label="Quitar uno">−</button><b>${cart[p.cod]}</b><button onclick="chg(${p.i},1)" aria-label="Añadir uno">+</button></div>`;
+const card=p=>{const q=cart[p.cod]||0,o=off(p),s=stt(p);return `<div class="pc">${o?`<span class="bd">-${o} %</span>`:''}<div class="vis" style="--h:${hue(p.cat)}" onclick="go('p-${p.i}')">${IC[p.cat]||'🧰'}</div><div class="br">${E(p.marca||p.cat)}</div><h3 onclick="go('p-${p.i}')">${E(p.n)}</h3>${cnt(p)?`<div class="sr2"><b>${stars(avg(p))}</b> ${fx(avg(p))} (${cnt(p)})</div>`:''}<div class="pp">${eur(p.p)}${o?`<s>${eur(p.pant)}</s>`:''}<small>IVA incluido</small></div><div class="st ${s[0]}">${s[1]}</div>${q?qty(p):`<button class="btn" ${p.stock<=0?'disabled':''} onclick="chg(${p.i},1)">Añadir a la cesta</button>`}</div>`};
+function chg(i,d){const p=P[i];let q=(cart[p.cod]||0)+d;if(q>p.stock){q=p.stock;toast('No hay más unidades en stock')}if(q<=0)delete cart[p.cod];else cart[p.cod]=q;saveC();render(false)}
+function del(i){delete cart[P[i].cod];saveC();render(false)}
+function catI(i){F=Object.assign(F0(),{cat:i<0?'':CATS[i],q:''});$('#q').value='';go('catalogo')}
+function ofi(i){F=Object.assign(F0(),{of:i<0?'':OFI[i]});$('#q').value='';go('catalogo')}
+function catK(i){F.cat=i<0?'':CATS[i];F.marca=[];render()}
+function ofer(){F=Object.assign(F0(),{oferta:true});$('#q').value='';go('catalogo')}
+function mar(i){F=Object.assign(F0(),{marca:[MARCAS[i]]});$('#q').value='';go('catalogo')}
+function tgM(i){const m=MARCAS[i];F.marca=F.marca.includes(m)?F.marca.filter(x=>x!=m):[...F.marca,m];rl()}
+function bq(){F=Object.assign(F0(),{q:$('#q').value});go('catalogo')}
+function clr(){F=F0();$('#q').value='';render()}
+function filt(){const k=F.q.trim().toLowerCase();const L=P.filter(p=>(!F.of||p.of==F.of)&&(!F.rt||avg(p)>=F.rt)&&(!F.cat||p.cat==F.cat)&&(!F.marca.length||F.marca.includes(p.marca))&&(!k||(p.n+' '+p.cod+' '+p.marca+' '+p.cat+' '+p.of).toLowerCase().includes(k))&&(!F.stock||p.stock>0)&&(!F.oferta||off(p))&&(F.min===''||p.p>=+F.min)&&(F.max===''||p.p<=+F.max)),s=F.sort;
+ if(s=='pa')L.sort((a,b)=>a.p-b.p);else if(s=='pd')L.sort((a,b)=>b.p-a.p);else if(s=='n')L.sort((a,b)=>a.n.localeCompare(b.n,'es'));else if(s=='of')L.sort((a,b)=>off(b)-off(a));else if(s=='rt')L.sort((a,b)=>avg(b)-avg(a)||cnt(b)-cnt(a));return L}
+function rl(){const L=filt();$('#pgr').innerHTML=L.map(card).join('')||'<p class="emp" style="grid-column:1/-1">No hay productos con estos filtros.</p>';$('#nc').textContent='| '+L.length+' productos'}
+function vHome(){const ofs=P.filter(off).slice(0,10),dest=P.filter(p=>!off(p)&&p.stock>0).slice(0,10);
+ return `<div class="hero"><div class="bn"><span class="tag">Material de lampistería</span><h2>Todo para tu instalación de agua y calefacción</h2><p>Pide por WhatsApp y te lo preparamos. Recogida en tienda o envío a domicilio.</p><button class="btn" onclick="catI(-1)">Ver todo el catálogo</button></div><div class="bs"><div class="bn b2"><h2>Ofertas de la semana</h2><button class="btn g" onclick="ofer()">Ver ofertas</button></div><div class="bn b3"><h2>¿Quieres que lo instalemos?</h2><button class="btn w" onclick="inst()">Pedir presupuesto</button></div></div></div>
+ <div class="vt"><div><b>Recogida en tienda</b>Te lo preparamos y pasas a por él</div><div><b>Envío a domicilio</b>Coste y plazo al confirmar</div><div><b>Asesoramiento de lampistas</b>Te ayudamos a elegir</div><div><b>Precios con IVA</b>Siempre incluido</div></div>
+ <div class="sec"><h2>Especialidades</h2></div><div class="cats of4">${OFI.map((o,i)=>`<div class="ct" style="--h:${i*80+160}" onclick="ofi(${i})"><i>${{Fontanería:'🚰',Electricidad:'⚡',Calefacción:'♨️',Gas:'🔥'}[o]}</i><b>${o}</b><small>${P.filter(p=>p.of==o).length} productos</small></div>`).join('')}</div><div class="sec"><h2>Departamentos</h2></div><div class="cats">${CATS.map((c,i)=>`<div class="ct" style="--h:${hue(c)}" onclick="catI(${i})"><i>${IC[c]||'🧰'}</i><b>${E(c)}</b><small>${P.filter(p=>p.cat==c).length} productos</small></div>`).join('')}</div>`+
+ (ofs.length?`<div class="sec"><h2>Ofertas</h2><a onclick="ofer()">Ver todas</a></div><div class="hs">${ofs.map(card).join('')}</div>`:'')+
+ `<div class="sec"><h2>Productos destacados</h2><a onclick="catI(-1)">Ver todo</a></div><div class="hs">${dest.map(card).join('')}</div>`+
+ (MARCAS.length?`<div class="sec"><h2>Marcas</h2></div><div class="mr">${MARCAS.map((m,i)=>`<button onclick="mar(${i})">${E(m)}</button>`).join('')}</div>`:'')+
+ `<div class="sv"><div><h2>Somos lampistas, no solo vendemos</h2><p>Si lo prefieres, instalamos el material que compras. Cuéntanos qué necesitas.</p></div><button class="btn w" onclick="inst()">Pedir instalación por WhatsApp</button></div>`}
+function vList(){const L=filt(),mc=[...new Set(P.filter(p=>!F.cat||p.cat==F.cat).map(p=>p.marca).filter(Boolean))].sort(),so=(v,t)=>`<option value="${v}" ${F.sort==v?'selected':''}>${t}</option>`;
+ const fl=`<aside class="fl"><h4>Especialidad</h4><button class="cl ${!F.of?'on':''}" onclick="ofi(-1)">Todas <small>${P.length}</small></button>${OFI.map((o,i)=>`<button class="cl ${F.of==o?'on':''}" onclick="ofi(${i})">${o} <small>${P.filter(p=>p.of==o).length}</small></button>`).join('')}<h4>Departamento</h4><button class="cl ${!F.cat?'on':''}" onclick="catK(-1)">Todos</button>${CATS.map((c,i)=>P.some(p=>p.cat==c&&(!F.of||p.of==F.of))?`<button class="cl ${F.cat==c?'on':''}" onclick="catK(${i})">${E(c)} <small>${P.filter(p=>p.cat==c&&(!F.of||p.of==F.of)).length}</small></button>`:'').join('')}${mc.length?`<h4>Marca</h4>${mc.map(m=>`<label><input type="checkbox" ${F.marca.includes(m)?'checked':''} onchange="tgM(${MARCAS.indexOf(m)})"> ${E(m)}</label>`).join('')}`:''}<h4>Precio (IVA incl.)</h4><div class="pr2"><input type="number" min="0" placeholder="Mín." value="${F.min}" onchange="F.min=this.value;rl()"><input type="number" min="0" placeholder="Máx." value="${F.max}" onchange="F.max=this.value;rl()"></div><h4>Valoración</h4><label><input type="checkbox" ${F.rt?'checked':''} onchange="F.rt=this.checked?4:0;rl()"> 4 estrellas o más</label><h4>Más filtros</h4><label><input type="checkbox" ${F.stock?'checked':''} onchange="F.stock=this.checked;rl()"> Solo en stock</label><label><input type="checkbox" ${F.oferta?'checked':''} onchange="F.oferta=this.checked;rl()"> Solo ofertas</label><button class="btn g" style="margin-top:12px;width:100%" onclick="clr()">Quitar filtros</button></aside>`;
+ return `<div class="crumb"><a onclick="go('inicio')">Inicio</a> › ${F.cat?`<a onclick="catI(-1)">Catálogo</a> › ${E(F.cat)}`:'Catálogo'}</div><div class="tb"><h1>${E(F.q?'Resultados para «'+F.q+'»':F.cat||F.of||'Todos los productos')} <small style="color:var(--mu);font-weight:400;font-size:15px" id="nc">| ${L.length} productos</small></h1><div style="display:flex;gap:8px;align-items:center"><button class="btn g fbt" onclick="$('#flw').classList.toggle('open')">Filtros</button><select onchange="F.sort=this.value;rl()" aria-label="Ordenar">${so('rel','Relevancia')}${so('pa','Precio: de menor a mayor')}${so('pd','Precio: de mayor a menor')}${so('n','Nombre A-Z')}${so('of','Mayor descuento')}${so('rt','Mejor valorados')}</select></div></div><div class="lay"><div id="flw">${fl}</div><div class="pg" id="pgr">${L.map(card).join('')||'<p class="emp" style="grid-column:1/-1">No hay productos con estos filtros.</p>'}</div></div>`}
+function vProd(i){const p=P[i];if(!p)return '<p class="emp">No encontramos este producto.</p>';const o=off(p),s=stt(p),rel=P.filter(x=>x.cat==p.cat&&x.i!=p.i).slice(0,6);
+ return `<div class="crumb"><a onclick="go('inicio')">Inicio</a> › <a onclick="catI(${CATS.indexOf(p.cat)})">${E(p.cat)}</a> › ${E(p.n)}</div><div class="pd"><div style="position:relative"><div class="vis big" style="--h:${hue(p.cat)};cursor:default">${IC[p.cat]||'🧰'}</div>${o?`<span class="bd" style="top:20px;left:14px;font-size:14px">-${o} %</span>`:''}</div><div><div class="br">${E(p.marca||p.cat)}</div><h1 style="font-size:25px;margin:4px 0">${E(p.n)}</h1><div class="note" style="margin:0 0 10px">Referencia ${E(p.cod)}</div>${cnt(p)?`<a class="sr2" style="cursor:pointer;display:block;margin-bottom:8px" onclick="document.getElementById('opi').scrollIntoView({behavior:'smooth'})"><b>${stars(avg(p))}</b> ${fx(avg(p))} · ${cnt(p)} ${cnt(p)==1?'opinión':'opiniones'}</a>`:''}<div class="pp" style="font-size:32px">${eur(p.p)}${o?`<s>${eur(p.pant)}</s>`:''}<small>IVA ${CAT.iva} % incluido · ${eur(p.p/(1+CAT.iva/100))} sin IVA</small></div><div class="st ${s[0]}" style="margin:8px 0">${s[1]}${p.stock>0&&p.stock<=10?' · quedan '+p.stock:''}</div><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">${cart[p.cod]?`<div style="width:150px">${qty(p)}</div>`:`<button class="btn" ${p.stock<=0?'disabled':''} onclick="chg(${p.i},1)">Añadir a la cesta</button>`}<button class="btn g" onclick="go('cesta')">Ir a la cesta</button></div><div class="bx" style="margin-top:16px"><h3>Cómo lo recibes</h3><p style="margin:0">🏬 Recogida en tienda<br>🚚 Envío a domicilio (coste y plazo al confirmar el pedido)</p></div></div></div><div class="bx"><h3>Descripción</h3><p style="margin:0">${E(p.desc||'Sin descripción.')}</p></div><div class="bx"><h3>Ficha técnica</h3><table class="tbl"><tr><td>Referencia</td><td>${E(p.cod)}</td></tr><tr><td>Especialidad</td><td>${E(p.of||'—')}</td></tr><tr><td>Marca</td><td>${E(p.marca||'—')}</td></tr><tr><td>Departamento</td><td>${E(p.cat)}</td></tr></table></div>${vOpi(p)}`+(rel.length?`<div class="sec"><h2>Productos relacionados</h2></div><div class="hs">${rel.map(card).join('')}</div>`:'')}
+function vCart(){const L=lines(),t=total(),b=t/(1+CAT.iva/100),env=FM.e=='Envío a domicilio';
+ if(!L.length)return `<div class="emp"><h2>Tu cesta está vacía</h2><p>Añade material desde el catálogo.</p><button class="btn" onclick="catI(-1)">Ver catálogo</button></div>`;
+ return `<div class="crumb"><a onclick="go('inicio')">Inicio</a> › Cesta</div><h1 style="margin-bottom:12px">Tu cesta</h1><div class="cart"><div>${L.map(x=>`<div class="li"><div class="vis" style="--h:${hue(x.p.cat)};cursor:default">${IC[x.p.cat]||'🧰'}</div><div><b>${E(x.p.n)}</b><div class="note" style="margin:2px 0 6px">Ref. ${E(x.p.cod)} · ${eur(x.p.p)} c/u</div><div style="max-width:140px">${qty(x.p)}</div></div><div style="text-align:right"><b>${eur(x.p.p*x.q)}</b><br><button class="note" style="background:none;border:0;cursor:pointer;color:var(--er)" onclick="del(${x.p.i})">Quitar</button></div></div>`).join('')}</div>
+ <div><div class="bx sm2"><h3>Resumen</h3><div><span>Base imponible</span><span>${eur(b)}</span></div><div><span>IVA ${CAT.iva} %</span><span>${eur(t-b)}</span></div><div><span>Entrega</span><span>${env?'Envío a confirmar':'Recogida gratis'}</span></div><div class="tt"><span>Total</span><span>${eur(t)}</span></div></div>
+ <div class="bx"><h3>Tus datos</h3><label class="f">Nombre<input value="${E(FM.n)}" autocomplete="name" oninput="FM.n=this.value;saveF()"></label><label class="f">Teléfono<input value="${E(FM.t)}" inputmode="tel" autocomplete="tel" oninput="FM.t=this.value;saveF()"></label><label class="f">Entrega<select onchange="FM.e=this.value;saveF();render(false)"><option ${!env?'selected':''}>Recoger en tienda</option><option ${env?'selected':''}>Envío a domicilio</option></select></label>${env?`<label class="f">Dirección de entrega<input value="${E(FM.d)}" autocomplete="street-address" oninput="FM.d=this.value;saveF()"></label>`:''}<label class="f">Notas (opcional)<textarea rows="2" oninput="FM.o=this.value;saveF()">${E(FM.o)}</textarea></label>
+ <button class="go wa" onclick="send('w')">Enviar pedido por WhatsApp</button><button class="go ml" onclick="send('g')">Enviar pedido por correo</button><button class="go sc" onclick="copyP()">Copiar el pedido</button><button class="go sc" onclick="exportToManagement()">Enviar a gestión</button><p class="note">No se cobra nada en la web. Al recibir tu pedido te confirmamos disponibilidad, plazo y forma de pago.</p></div></div></div>`}
+function order(){const n=FM.n.trim(),t=FM.t.trim(),e=FM.e,d=FM.d.trim(),o=FM.o.trim();
+ if(!lines().length){toast('Tu cesta está vacía');return null}if(!n||!t){toast('Escribe tu nombre y tu teléfono');return null}if(e=='Envío a domicilio'&&!d){toast('Escribe la dirección de entrega');return null}
+ return 'Pedido tienda online\nCliente: '+n+'\nTeléfono: '+t+'\nEntrega: '+e+(e=='Envío a domicilio'?'\nDirección: '+d:'')+'\nProductos:\n'+lines().map(x=>x.p.cod+' × '+x.q+' · '+x.p.n+' · '+eur(x.p.p*x.q)).join('\n')+'\nTotal: '+eur(total())+' (IVA incluido)'+(o?'\nNotas: '+o:'')}
+function send(k){const m=order();if(!m)return;window.open(k=='w'?'https://wa.me/'+ph(CAT.telefono)+'?text='+encodeURIComponent(m):'https://mail.google.com/mail/?view=cm&to='+encodeURIComponent(CAT.email||'')+'&su='+encodeURIComponent('Pedido tienda online')+'&body='+encodeURIComponent(m),'_blank')}
+async function copyP(){const m=order();if(!m)return;try{await navigator.clipboard.writeText(m);toast('Pedido copiado')}catch(e){toast('No se pudo copiar')}}
+function exportToManagement(){const m=order();if(!m)return;toast('Pedido listo para copiar y pegar en el chat de la app de gestión')}
+// Conexión WebSocket con la app de gestión
+let ws = null;
+function connectToManagement() {
+    try {
+        ws = new WebSocket((location.protocol==='https:'?'wss://':'ws://')+location.host);
+        ws.onopen = () => { console.log('Conectado a la app de gestión'); };
+        ws.onclose = () => { console.log('Desconectado, reintentando...'); setTimeout(connectToManagement,3000); };
+        ws.onmessage = (event) => {
+            try {
+                const data = JSON.parse(event.data);
+                if (data.type === 'productUpdate') {
+                    console.log('Actualización de productos recibida');
+                    // Opcional: recargar catálogo
+                    // window.location.reload();
+                }
+            } catch (e) {
+                console.error('Error parseando mensaje:', e);
+            }
+        };
+    } catch (e) {
+        console.log('WebSocket no disponible');
+    }
+}
+
+// Enviar pedidos automáticamente
+function sendToManagementAuto() {
+    const m = order();
+    if (!m || !ws) return;
+
+    const orderData = {
+        type: 'newOrder',
+        data: {
+            client: FM.n,
+            phone: FM.t,
+            delivery: FM.e,
+            address: FM.d,
+            notes: FM.o,
+            items: lines().map(x => ({
+                code: x.p.cod,
+                name: x.p.n,
+                quantity: x.q,
+                price: x.p.p
+            })),
+            total: total()
+        }
+    };
+
+    ws.send(JSON.stringify(orderData));
+    toast('Pedido enviado automáticamente a gestión');
+}
+
+// Modificar la función exportToManagement para usar WebSocket
+function exportToManagement() {
+    sendToManagementAuto();
+    copyP(); // También copiar al portapapeles
+}
+
+// Inicializar conexión cuando el DOM esté listo
+document.addEventListener('DOMContentLoaded', connectToManagement);
+function inst(){window.open('https://wa.me/'+ph(CAT.telefono)+'?text='+encodeURIComponent('Hola, quiero pedir presupuesto de instalación. Necesito: '),'_blank')}
+function nv(){const h=H();$('#nav').innerHTML=`<button class="${h=='catalogo'&&!F.cat&&!F.of&&!F.oferta?'on':''}" onclick="catI(-1)">☰ Todo el catálogo</button>`+OFI.map((o,i)=>`<button class="${h=='catalogo'&&F.of==o&&!F.cat?'on':''}" onclick="ofi(${i})">${o}</button>`).join('')+`<button class="of ${h=='catalogo'&&F.oferta?'on':''}" onclick="ofer()">% Ofertas</button><button onclick="inst()">🛠️ Instalación</button>`}
+function hdr(){$('#cn').textContent=count();$('#ct').textContent=eur(total())}
+function render(sc){const h=H(),a=$('#app');a.innerHTML=h=='catalogo'?vList():h=='cesta'?vCart():h.startsWith('p-')?vProd(+h.slice(2)):vHome();nv();hdr();if(sc!==false)window.scrollTo(0,0)}
+window.addEventListener('hashchange',()=>render());
+(function(){$('#nm').textContent=CAT.negocio;document.title='Tienda · '+CAT.negocio;
+ $('#ft').innerHTML=`<div class="fg"><div><h4>Ayuda y contacto</h4>${CAT.telefono?`<p>WhatsApp: ${E(CAT.telefono)}</p>`:'<p>Atención por WhatsApp</p>'}${CAT.email?`<p>${E(CAT.email)}</p>`:''}<p><a onclick="inst()">Escríbenos</a></p></div><div><h4>Comprar</h4><p>Elige, añade a la cesta y envía el pedido.</p><p>Formas de pago: te las confirmamos al recibir el pedido.</p><p>Recogida en tienda o envío a domicilio.</p></div><div><h4>Garantía y devoluciones</h4><p>Garantía legal de 3 años en productos nuevos.</p><p>14 días para desistir en compras a distancia, según la ley.</p></div><div><h4>Servicios</h4><p>Instalación por lampistas profesionales.</p><p>Presupuesto sin compromiso.</p><p>Avisos y averías urgentes.</p></div></div><div class="cp">${E(CAT.negocio)} · Precios con IVA incluido · Catálogo del ${E(CAT.fecha)}</div>`;
+ Object.keys(cart).forEach(c=>{if(!P.find(x=>x.cod==c))delete cart[c]});render(false)})();
+</script></body></html>
